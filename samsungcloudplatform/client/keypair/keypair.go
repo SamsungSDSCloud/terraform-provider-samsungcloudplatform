@@ -1,8 +1,8 @@
 package keypair
 
 import (
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	keypair "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/key-pair"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	keypair "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/key-pair"
 	"github.com/antihax/optional"
 	"golang.org/x/net/context"
 )

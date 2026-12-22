@@ -3,7 +3,7 @@ package profile_test
 import (
 	"testing"
 
-	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/internal/profile"
+	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/internal/profile"
 )
 
 func TestProfile_Empty(t *testing.T) {

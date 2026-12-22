@@ -2,8 +2,8 @@ package placementgroup
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	placementgroup "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/placement-group"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	placementgroup "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/placement-group"
 	"github.com/antihax/optional"
 )
 

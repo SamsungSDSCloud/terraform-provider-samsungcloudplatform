@@ -1,8 +1,8 @@
 package hpclitenew
 
 import (
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	hpclitenew "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/hpc-lite-new"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	hpclitenew "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/hpc-lite-new"
 	"golang.org/x/net/context"
 	"net/http"
 )

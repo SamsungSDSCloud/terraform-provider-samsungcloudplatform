@@ -3,10 +3,10 @@ package configinspection
 import (
 	"context"
 
-	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform"
-	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform/client"
-	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform/common"
-	configinspection "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/config-inspection"
+	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform"
+	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform/client"
+	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform/common"
+	configinspection "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/config-inspection"
 	"github.com/antihax/optional"
 	"github.com/hashicorp/terraform-plugin-sdk/v2/diag"
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"

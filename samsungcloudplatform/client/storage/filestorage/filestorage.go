@@ -2,8 +2,8 @@ package filestorage
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	filestorage2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/file-storage2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	filestorage2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/file-storage2"
 )
 
 type Client struct {

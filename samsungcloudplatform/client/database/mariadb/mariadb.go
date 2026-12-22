@@ -2,8 +2,8 @@ package mariadb
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/mariadb"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/mariadb"
 )
 
 type Client struct {

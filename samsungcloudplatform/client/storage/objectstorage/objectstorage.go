@@ -2,8 +2,8 @@ package objectstorage
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	objectstorage "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/object-storage"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	objectstorage "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/object-storage"
 )
 
 type Client struct {

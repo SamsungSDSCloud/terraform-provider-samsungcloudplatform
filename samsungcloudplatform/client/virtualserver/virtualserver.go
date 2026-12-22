@@ -2,8 +2,8 @@ package virtualserver
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	virtualserver2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/virtual-server2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	virtualserver2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/virtual-server2"
 	"github.com/antihax/optional"
 )
 

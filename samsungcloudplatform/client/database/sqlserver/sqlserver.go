@@ -2,8 +2,8 @@ package sqlserver
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/sqlserver"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/sqlserver"
 )
 
 type Client struct {

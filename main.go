@@ -2,8 +2,8 @@ package main
 
 import (
 	"flag"
-	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform"
-	_ "github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform/service"
+	"github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform"
+	_ "github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform/service"
 	"github.com/hashicorp/terraform-plugin-sdk/v2/plugin"
 )
 

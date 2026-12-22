@@ -1,6 +1,6 @@
 package client
 
-import scpsdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
+import scpsdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
 
 type Config struct {
 	ServiceHost     string

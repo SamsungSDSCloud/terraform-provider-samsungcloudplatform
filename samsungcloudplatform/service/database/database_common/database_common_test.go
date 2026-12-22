@@ -1,7 +1,7 @@
 package database_common
 
 import (
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/sqlserver"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/sqlserver"
 	"reflect"
 	"testing"
 )

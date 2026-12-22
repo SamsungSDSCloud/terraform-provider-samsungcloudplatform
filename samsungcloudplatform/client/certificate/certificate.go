@@ -2,8 +2,8 @@ package certificate
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/certificate"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/certificate"
 )
 
 type Client struct {

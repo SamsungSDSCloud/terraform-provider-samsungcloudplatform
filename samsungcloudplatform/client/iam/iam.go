@@ -3,8 +3,8 @@ package iam
 import (
 	"context"
 	"fmt"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/iam"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/iam"
 	"github.com/antihax/optional"
 	"net/http"
 )

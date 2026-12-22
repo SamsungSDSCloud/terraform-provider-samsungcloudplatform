@@ -2,8 +2,8 @@ package backup
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/backup2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	"github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/backup2"
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
 )
 

@@ -2,8 +2,8 @@ package dns
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	dns2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/dns2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	dns2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/dns2"
 )
 
 type Client struct {

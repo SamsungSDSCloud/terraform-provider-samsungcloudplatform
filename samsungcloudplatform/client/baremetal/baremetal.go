@@ -2,8 +2,8 @@ package baremetal
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	baremetal "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/bare-metal-server"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	baremetal "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/bare-metal-server"
 	"github.com/antihax/optional"
 )
 

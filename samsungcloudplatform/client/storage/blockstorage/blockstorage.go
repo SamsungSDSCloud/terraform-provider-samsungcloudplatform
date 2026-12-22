@@ -3,8 +3,8 @@ package blockstorage
 import (
 	"context"
 
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	blockstorage2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/block-storage2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	blockstorage2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/block-storage2"
 	"github.com/antihax/optional"
 )
 

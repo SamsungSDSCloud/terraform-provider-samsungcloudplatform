@@ -2,8 +2,8 @@ package transitgateway
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	transitgateway2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/transit-gateway2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	transitgateway2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/transit-gateway2"
 	"github.com/antihax/optional"
 )
 

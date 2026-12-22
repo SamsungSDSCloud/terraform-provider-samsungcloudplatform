@@ -4,8 +4,8 @@ import (
 	"context"
 	_ "github.com/antihax/optional"
 
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	publicip2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/public-ip2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	publicip2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/public-ip2"
 )
 
 type Client struct {

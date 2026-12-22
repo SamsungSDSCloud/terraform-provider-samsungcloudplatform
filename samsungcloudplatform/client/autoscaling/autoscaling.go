@@ -2,8 +2,8 @@ package autoscaling
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	autoscaling2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/autoscaling2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	autoscaling2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/autoscaling2"
 )
 
 type Client struct {

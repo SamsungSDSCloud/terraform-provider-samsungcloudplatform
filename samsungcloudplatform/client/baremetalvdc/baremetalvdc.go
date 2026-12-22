@@ -2,8 +2,8 @@ package baremetalvdc
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	baremetalvdc "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/bare-metal-server-vdc"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	baremetalvdc "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/bare-metal-server-vdc"
 	"github.com/antihax/optional"
 )
 

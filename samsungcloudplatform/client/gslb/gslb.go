@@ -2,8 +2,8 @@ package gslb
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	gslb2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/gslb2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	gslb2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/gslb2"
 )
 
 type Client struct {

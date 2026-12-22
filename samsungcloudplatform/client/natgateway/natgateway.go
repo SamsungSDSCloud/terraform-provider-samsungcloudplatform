@@ -3,8 +3,8 @@ package natgateway
 import (
 	"context"
 
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	natgateway2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/nat-gateway2"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	natgateway2 "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/nat-gateway2"
 )
 
 type Client struct {

@@ -1,6 +1,6 @@
 package baremetalvdc
 
-import "github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v3/samsungcloudplatform/client/baremetal"
+import "github.com/SamsungSDSCloud/terraform-provider-samsungcloudplatform/v4/samsungcloudplatform/client/baremetal"
 
 type BMVDCServerCreateRequest struct {
 	// Block ID Block ID is obtained through @[View Project Details]

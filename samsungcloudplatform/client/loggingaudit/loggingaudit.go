@@ -2,8 +2,8 @@ package loggingaudit
 
 import (
 	"context"
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	loggingaudit "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/logging-audit"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	loggingaudit "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/logging-audit"
 	"github.com/antihax/optional"
 )
 

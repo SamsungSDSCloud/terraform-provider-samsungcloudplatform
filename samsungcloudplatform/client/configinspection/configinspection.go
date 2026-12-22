@@ -3,8 +3,8 @@ package configinspection
 import (
 	"context"
 
-	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/client"
-	configinspection "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v3/library/config-inspection"
+	sdk "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/client"
+	configinspection "github.com/SamsungSDSCloud/terraform-sdk-samsungcloudplatform/v4/library/config-inspection"
 )
 
 type Client struct {
